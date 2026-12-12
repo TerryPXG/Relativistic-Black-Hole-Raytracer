@@ -1,8 +1,5 @@
 # Relativistic-Black-Hole-Raytracer
 Real-time 3D gravitational lensing and accretion disk simulation in C++ using OpenMP and SFML 3.
-# Relativistic Black Hole Ray-Tracer
-
-A real-time 3D gravitational lensing and accretion disk simulation written in **C++** using **OpenMP** and **SFML 3**.
 
 ## Features
 * **Relativistic Ray-Marching:** Numerically integrates photon trajectories in curved spacetime using General Relativity corrections ($\frac{3GML^2}{c^2 r^4}$) and Schwarzschild event horizon detection ($r_s = \frac{2GM}{c^2}$).
